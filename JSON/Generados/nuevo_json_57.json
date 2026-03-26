@@ -1,0 +1,60 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "57",
+    "dFeEmiDE": "2024-10-28 16:05:48",
+    "iTImp": 1,
+    "cMoneOpe": "USD",
+    "dCondTiCam": "1",
+    "dTiCam": "7769.4900",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "80026596",
+        "dDVRec": 3,
+        "dNomRec": "GAESA SA",
+        "dDirRec": "Brasil 826 Asunción 001220",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "fernando.gaesa@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 7 Oper.:2023831822414",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 1248.0,
+            "dTotBruOpeItem": 1248.0,
+            "dTotOpeItem": 1248.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 1248.0,
+        "dTotOpe": 1248.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 1248.0,
+        "dTotalGs": "9696323.5200"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000005722024091915828147017"
+        }
+    ]
+}

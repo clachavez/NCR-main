@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "24",
+    "dFeEmiDE": "2024-10-25 15:17:08",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "80030503",
+        "dDVRec": 5,
+        "dNomRec": "CIE S.A.",
+        "dDirRec": "CAMPO VIA EARBOLITOS",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "ciesa@cie.com.py"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 18 Oper.:20234171700030",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 956450.0,
+            "dTotBruOpeItem": 956450.0,
+            "dTotOpeItem": 956450.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 956450.0,
+        "dTotOpe": 956450.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 956450.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000002322024091111209147584"
+        }
+    ]
+}

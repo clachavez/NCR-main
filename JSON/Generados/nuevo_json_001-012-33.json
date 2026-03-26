@@ -1,0 +1,76 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "012",
+    "dNumDoc": "33",
+    "dFeEmiDE": "2025-02-12 10:50:31",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "80137314-0",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "ESCALA PTK SA",
+        "dDirRec": "Emiliano R Fernandez c Joel Estigarribia",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "aguiarnico.na@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 5 Oper.:20247151120403",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 639350.0,
+            "dTotBruOpeItem": 639350.0,
+            "dTotOpeItem": 639350.0,
+            "iAfecIVA": 3,
+            "dPropIVA": 0,
+            "dTasaIVA": 0,
+            "dBasGravIVA": 0,
+            "dLiqIVAItem": 0,
+            "dBasExe": 0
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 639350.0,
+        "dSub5": 0,
+        "dSub10": 0,
+        "dTotOpe": 639350.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 639350.0,
+        "dIVA5": 0,
+        "dIVA10": 0,
+        "dLiqTotIVA5": null,
+        "dLiqTotIVA10": null,
+        "dIVAComi": null,
+        "dTotIVA": 0,
+        "dBaseGrav5": 0,
+        "dBaseGrav10": 0,
+        "dTBasGraIVA": 0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001015000178222024120414379975494"
+        }
+    ]
+}

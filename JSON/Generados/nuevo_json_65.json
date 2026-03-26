@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "65",
+    "dFeEmiDE": "2024-10-25 15:17:24",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "5186327",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "ROBADIN SALDIVAR RUBEN JESUS",
+        "dDirRec": "",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "rubenjesusrobadin@hotmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 5 Oper.:20236271050187",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 530150.0,
+            "dTotBruOpeItem": 530150.0,
+            "dTotOpeItem": 530150.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 530150.0,
+        "dTotOpe": 530150.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 530150.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000006522024092414944021583"
+        }
+    ]
+}

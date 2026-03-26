@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "32",
+    "dFeEmiDE": "2024-10-25 15:17:11",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "80089722",
+        "dDVRec": 6,
+        "dNomRec": "HANOI S.A",
+        "dDirRec": "Nuestra Señora del Carmen 1332 esquina San Martin",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "hanoimonchis@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 2 Oper.:2024831326481",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 415650.0,
+            "dTotBruOpeItem": 415650.0,
+            "dTotOpeItem": 415650.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 415650.0,
+        "dTotOpe": 415650.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 415650.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000003122024091118700844294"
+        }
+    ]
+}

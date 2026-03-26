@@ -1,0 +1,60 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "79",
+    "dFeEmiDE": "2024-11-07 11:09:59",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "80067095",
+        "dDVRec": 7,
+        "dNomRec": "CATHAY SA EMISORA",
+        "dDirRec": "Coronel Alcides Basualdo 423 casi Domingo Portillo",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "maiaferreiradure@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Matrícula, Período: 75 Año: 2024",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 300000.0,
+            "dTotBruOpeItem": 300000.0,
+            "dTotOpeItem": 300000.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 300000.0,
+        "dTotOpe": 300000.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 300000.0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001013000102222024102914031153895"
+        }
+    ]
+}

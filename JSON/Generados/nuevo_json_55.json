@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "55",
+    "dFeEmiDE": "2024-10-25 15:17:21",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "4236040",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "FEHR  LEWINA",
+        "dDirRec": "",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "lewinafehr123@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Matrícula, Período: 4 Año: 2024",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 99000.0,
+            "dTotBruOpeItem": 99000.0,
+            "dTotOpeItem": 99000.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 99000.0,
+        "dTotOpe": 99000.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 99000.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000005522024091819968859597"
+        }
+    ]
+}

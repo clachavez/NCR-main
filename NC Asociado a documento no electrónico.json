@@ -1,0 +1,62 @@
+[
+    {
+        "iTiDE": 5,
+        "dEst": "001",
+        "dPunExp": "001",
+        "dNumDoc": "0000001",
+        "dFeEmiDE": "2024-10-18 08:00:00",
+        "iTImp": 1,
+        "cMoneOpe": "PYG",
+        "gDatRec": {
+            "iNatRec": 1,
+            "iTiOpe": 2,
+            "cPaisRec": "PRY",
+            "iTiContRec": 2,
+            "dRucRec": "80013366",
+            "dDVRec": 8,
+            "dNomRec": "AUTOMOTORES Y MAQUINARIA SAECA",
+            "dDirRec": "Automotores y Maquinaria SAECA",
+            "dNumCasRec": 0,
+            "cCiuRec": 1,
+            "dEmailRec": "a.rivarolab@automaq.com.py"
+        },
+        "iMotEmi": 2,
+        "gCamItem": [
+            {
+                "dCodInt": "1",
+                "dDesProSer": "Pago Cuota 2 Oper.:202475951234",
+                "cUniMed": 77,
+                "dDesUniMed": "UNI",
+                "dCantProSer": 1,
+                "dPUniProSer": 726400,
+                "dTotBruOpeItem": 726400,
+                "dTotOpeItem": 726400,
+                "iAfecIVA": 3
+            }
+        ],
+        "gTotSub": {
+            "dSubExe": 726400,
+            "dTotOpe": 726400,
+            "dTotDesc": 0,
+            "dTotDescGlotem": 0,
+            "dTotAntItem": 0,
+            "dTotAnt": 0,
+            "dPorcDescTotal": 0,
+            "dDescTotal": 0,
+            "dAnticipo": 0,
+            "dRedon": 0,
+            "dTotGralOpe": 726400
+        },
+        "gCamDEAsoc": [
+            {
+                "iTipDocAso": 2,
+                "dNTimDI": "12345678", // Timbrado del documento preimpreso
+                "dEstDocAso": "001", // Establecimiento del documento preimpreso
+                "dPExpDocAso": "001", // Punto de expedición o caja del documento preimpreso
+                "dNumDocAso": "0000001", // Numero del documento preimpreso
+                "iTipoDocAso": 1, // Tipo de documento preimpreso (1 - Factura)
+                "dFecEmiDI": "2024-10-18" // Fecha de emisión del documento preimpreso
+            }
+        ]
+    }
+]

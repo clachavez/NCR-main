@@ -1,0 +1,60 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "75",
+    "dFeEmiDE": "2024-11-01 10:57:35",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "2502745",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "BOGADO GIMÉNEZALDO RAMÓN",
+        "dDirRec": "",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "aldo1431@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Matrícula, Período: 29 Año: 2024",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 250000.0,
+            "dTotBruOpeItem": 250000.0,
+            "dTotOpeItem": 250000.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 250000.0,
+        "dTotOpe": 250000.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 250000.0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001017000142822024100310887630408"
+        }
+    ]
+}

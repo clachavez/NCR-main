@@ -1,0 +1,65 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "013",
+    "dNumDoc": "17",
+    "dFeEmiDE": "2024-12-03 14:44:40",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "2230727",
+        "dDVRec": 3,
+        "dNomRec": "MARIO HUGO BAREIRO TORRES",
+        "dDirRec": "Av Brasilia 1100",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "mariobareiro23@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Matrícula, Período: 11 Año: 2024",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 499500.0,
+            "dTotBruOpeItem": 499500.0,
+            "dTotOpeItem": 499500.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 499500.0,
+        "dTotOpe": 499500.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 499500.0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 2,
+            "dNTimDI": "17012566",
+            "dEstDocAso": "001",
+            "dPExpDocAso": "005",
+            "dNumDocAso": "0212761",
+            "iTipoDocAso": 1,
+            "dFecEmiDI": "2024-08-30"
+        }
+    ]
+}

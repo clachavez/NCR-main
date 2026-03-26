@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "26",
+    "dFeEmiDE": "2024-10-25 15:17:09",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "80030503",
+        "dDVRec": 5,
+        "dNomRec": "CIE S.A",
+        "dDirRec": "CAMPO VIA E ARBOLITOS",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "ciesa@cie.com.py"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 2 Oper.:2024791050278",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 571700.0,
+            "dTotBruOpeItem": 571700.0,
+            "dTotOpeItem": 571700.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 571700.0,
+        "dTotOpe": 571700.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 571700.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000002522024091116558275620"
+        }
+    ]
+}

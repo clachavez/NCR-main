@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "37",
+    "dFeEmiDE": "2024-10-25 15:17:12",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "3551046",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "RECALDE PANIAGUA ELDA MARÍA",
+        "dDirRec": "",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "eldamrecalde@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 1 Oper.:20248141426253",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 479700.0,
+            "dTotBruOpeItem": 479700.0,
+            "dTotOpeItem": 479700.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 479700.0,
+        "dTotOpe": 479700.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 479700.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000003622024091217672873792"
+        }
+    ]
+}

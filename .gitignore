@@ -1,0 +1,19 @@
+# Ignorar entorno virtual
+.venv/
+
+# Ignorar cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos locales y logs
+*.env
+*.log
+
+# Excel temporales
+*.xlsx
+*.xls
+
+# Configuración de VS Code
+.vscode/

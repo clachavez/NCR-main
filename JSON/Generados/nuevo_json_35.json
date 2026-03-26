@@ -1,0 +1,60 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "35",
+    "dFeEmiDE": "2024-10-28 16:05:47",
+    "iTImp": 1,
+    "cMoneOpe": "USD",
+    "dCondTiCam": "1",
+    "dTiCam": "7656.0800",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "1282691",
+        "dDVRec": 0,
+        "dNomRec": "MIKELJ HAFNER MARCOS ANDRES",
+        "dDirRec": "brasilia 1000",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "marcosm@tecnimet.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 11,12,13 Oper.:2024751830236",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 3083.0,
+            "dTotBruOpeItem": 3083.0,
+            "dTotOpeItem": 3083.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 3083.0,
+        "dTotOpe": 3083.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 3083.0,
+        "dTotalGs": "23603694.6400"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000003422024091113026012086"
+        }
+    ]
+}

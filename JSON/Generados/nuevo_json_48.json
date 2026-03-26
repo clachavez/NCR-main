@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "48",
+    "dFeEmiDE": "2024-10-25 15:17:15",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "80005309",
+        "dDVRec": 5,
+        "dNomRec": "BOLSA DE VALORES Y PRODUCTOS DE ASUNCION SA",
+        "dDirRec": "Gonzalo Bulnes c Avenida España 01 km",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "luztellez91@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 16 Oper.:20235231107584",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 920900.0,
+            "dTotBruOpeItem": 920900.0,
+            "dTotOpeItem": 920900.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 920900.0,
+        "dTotOpe": 920900.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 920900.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000004722024091615536409388"
+        }
+    ]
+}

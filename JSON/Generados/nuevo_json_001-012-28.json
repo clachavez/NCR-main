@@ -1,0 +1,76 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "012",
+    "dNumDoc": "28",
+    "dFeEmiDE": "2025-02-06 11:35:55",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "3527453",
+        "dDVRec": 0,
+        "dNomRec": "ANGEL FRANCISCO BENITEZ VERA",
+        "dDirRec": "YBYRAPYTA 2385 CASI VENCEDORES DEL CHACO",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "angelbeni@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Cancela Cuotas:19",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 659700.0,
+            "dTotBruOpeItem": 659700.0,
+            "dTotOpeItem": 659700.0,
+            "iAfecIVA": 3,
+            "dPropIVA": 0,
+            "dTasaIVA": 0,
+            "dBasGravIVA": 0,
+            "dLiqIVAItem": 0,
+            "dBasExe": 0
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 659700.0,
+        "dSub5": 0,
+        "dSub10": 0,
+        "dTotOpe": 659700.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 659700.0,
+        "dIVA5": 0,
+        "dIVA10": 0,
+        "dLiqTotIVA5": null,
+        "dLiqTotIVA10": null,
+        "dIVAComi": null,
+        "dTotIVA": 0,
+        "dBaseGrav5": 0,
+        "dBaseGrav10": 0,
+        "dTBasGraIVA": 0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001017005535822025010212507381779"
+        }
+    ]
+}

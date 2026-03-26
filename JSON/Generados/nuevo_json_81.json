@@ -1,0 +1,60 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "81",
+    "dFeEmiDE": "2024-11-25 10:44:45",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "4386621",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "ZARACHO ZARZA DERLIS WILSON",
+        "dDirRec": "Campo via y republica de colombia",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "willizaracho1990@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 1 Oper.:20249281822123",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 305200.0,
+            "dTotBruOpeItem": 305200.0,
+            "dTotOpeItem": 305200.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 305200.0,
+        "dTotOpe": 305200.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 305200.0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001014000080122024100816122206280"
+        }
+    ]
+}

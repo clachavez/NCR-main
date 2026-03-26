@@ -1,0 +1,65 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "013",
+    "dNumDoc": "136",
+    "dFeEmiDE": "2025-07-30 09:57:47",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": null,
+        "dRucRec": "nan",
+        "dDVRec": 0,
+        "dNomRec": "VILLANUEVA   BLASIDA",
+        "dDirRec": "Sin dirección",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "sinemail@americana.edu.py"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Factura Física",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 499500.0,
+            "dTotBruOpeItem": 499500.0,
+            "dTotOpeItem": 499500.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 499500.0,
+        "dTotOpe": 499500.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 499500.0,
+        "dTotalGs": null
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 2,
+            "dNTimDI": "17214168",
+            "dEstDocAso": "001",
+            "dPExpDocAso": "013",
+            "dNumDocAso": "0000215",
+            "iTipoDocAso": 1,
+            "dFecEmiDI": "2024-05-17"
+        }
+    ]
+}

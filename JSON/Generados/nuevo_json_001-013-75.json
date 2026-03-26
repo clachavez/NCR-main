@@ -1,0 +1,76 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "013",
+    "dNumDoc": "75",
+    "dFeEmiDE": "2025-03-12 13:11:34",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "4484974",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "MENDOZA ESQUIVELAINARA GEORGINA",
+        "dDirRec": "",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "ainaramendoz@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Matrícula, Período: 1Año: 2025",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 500000.0,
+            "dTotBruOpeItem": 500000.0,
+            "dTotOpeItem": 500000.0,
+            "iAfecIVA": 3,
+            "dPropIVA": 0,
+            "dTasaIVA": 0,
+            "dBasGravIVA": 0,
+            "dLiqIVAItem": 0,
+            "dBasExe": 0
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 500000.0,
+        "dSub5": 0,
+        "dSub10": 0,
+        "dTotOpe": 500000.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 500000.0,
+        "dIVA5": 0,
+        "dIVA10": 0,
+        "dLiqTotIVA5": null,
+        "dLiqTotIVA10": null,
+        "dIVAComi": null,
+        "dTotIVA": 0,
+        "dBaseGrav5": 0,
+        "dBaseGrav10": 0,
+        "dTBasGraIVA": 0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001017005671022025010617306427135"
+        }
+    ]
+}

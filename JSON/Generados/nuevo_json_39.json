@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "39",
+    "dFeEmiDE": "2024-10-25 15:17:13",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "4531100",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "VALDOVINOS LEIVA ROCIO NATHALY",
+        "dDirRec": "12 PROYECTADAS C 15 DE AGOSTO Nº 578",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "rocioval94@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Matrícula, Período: 11 Año: 2024",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 600000.0,
+            "dTotBruOpeItem": 600000.0,
+            "dTotOpeItem": 600000.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 600000.0,
+        "dTotOpe": 600000.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 600000.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000003822024091211046923145"
+        }
+    ]
+}

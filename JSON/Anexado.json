@@ -1,0 +1,67 @@
+[
+    {
+        "iTiDE": 5,
+        "dEst": "001",
+        "dPunExp": "007",
+        "dNumDoc": "353",
+        "dFeEmiDE": "2026-02-12 11:38:57",
+        "iTImp": 1,
+        "cMoneOpe": "PYG",
+        "dCondTiCam": null,
+        "dTiCam": null,
+        "gDatRec": {
+            "iNatRec": 1,
+            "iTiOpe": 2,
+            "iTipIDRec": 1,
+            "cPaisRec": "PRY",
+            "iTiContRec": "2",
+            "dNumIDRec": "",
+            "dRucRec": "7028498",
+            "dDVRec": 9,
+            "dNomRec": "EVER PEREZ",
+            "dDirRec": "Avda. Von Polesky casi Paso Medin",
+            "dNumCasRec": 0,
+            "cCiuRec": 1,
+            "dEmailRec": "diana.rosa.cano@gmail.com"
+        },
+        "iMotEmi": 2,
+        "gCamItem": [
+            {
+                "dCodInt": "1",
+                "dDesProSer": "Pago cuota: 3 Oper.2024219826521",
+                "cUniMed": 77,
+                "dDesUniMed": "UNI",
+                "dCantProSer": 1,
+                "dPUniProSer": 597500.0,
+                "dTotBruOpeItem": 597500.0,
+                "dTotOpeItem": 597500.0,
+                "iAfecIVA": 3
+            }
+        ],
+        "gTotSub": {
+            "dSubExe": 597500.0,
+            "dTotOpe": 597500.0,
+            "dTotDesc": 0,
+            "dTotDescGlotem": 0,
+            "dTotAntItem": 0,
+            "dTotAnt": 0,
+            "dPorcDescTotal": 0,
+            "dDescTotal": 0,
+            "dAnticipo": 0,
+            "dRedon": 0,
+            "dTotGralOpe": 597500.0,
+            "dTotalGs": null
+        },
+        "gCamDEAsoc": [
+            {
+                "iTipDocAso": 2,
+                "dNTimDI": "16631731",
+                "dEstDocAso": "001",
+                "dPExpDocAso": "008",
+                "dNumDocAso": "0060450",
+                "iTipoDocAso": 1,
+                "dFecEmiDI": "2024-05-09"
+            }
+        ]
+    }
+]

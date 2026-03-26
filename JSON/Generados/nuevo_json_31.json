@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "31",
+    "dFeEmiDE": "2024-10-25 15:17:10",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "3976274",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "SACCARELLO CANTUNI ESTEFANÍA SOFÍA",
+        "dDirRec": "AVDA BRASILIA N 1100   Bo",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "estefisac@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 23 Oper.:20221071845171",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 930550.0,
+            "dTotBruOpeItem": 930550.0,
+            "dTotOpeItem": 930550.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 930550.0,
+        "dTotOpe": 930550.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 930550.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000003022024091114042108417"
+        }
+    ]
+}

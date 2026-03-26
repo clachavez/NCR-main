@@ -1,0 +1,65 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "013",
+    "dNumDoc": "3",
+    "dFeEmiDE": "2024-12-03 14:44:22",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "3686822",
+        "dDVRec": 1,
+        "dNomRec": "MARINA ENCARNACION BENITEZ DELVALLE",
+        "dDirRec": "Avda Brasilia 1100",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "marinajoyas81@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Cancela Cuotas:  3",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 462300.0,
+            "dTotBruOpeItem": 462300.0,
+            "dTotOpeItem": 462300.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 462300.0,
+        "dTotOpe": 462300.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 462300.0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 2,
+            "dNTimDI": "17214168",
+            "dEstDocAso": "001",
+            "dPExpDocAso": "007",
+            "dNumDocAso": "0897306",
+            "iTipoDocAso": 1,
+            "dFecEmiDI": "2024-06-06"
+        }
+    ]
+}

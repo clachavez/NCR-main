@@ -1,0 +1,65 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "013",
+    "dNumDoc": "11",
+    "dFeEmiDE": "2024-12-03 14:44:32",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "1693625",
+        "dDVRec": 6,
+        "dNomRec": "ROMERO ESPINOLA, GUSTAVO RENE",
+        "dDirRec": "Av Brasilia 1100",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "pelu_romero@hotmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Cancela Cuotas:  1",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 633300.0,
+            "dTotBruOpeItem": 633300.0,
+            "dTotOpeItem": 633300.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 633300.0,
+        "dTotOpe": 633300.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 633300.0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 2,
+            "dNTimDI": "17080594",
+            "dEstDocAso": "001",
+            "dPExpDocAso": "007",
+            "dNumDocAso": "0878516",
+            "iTipoDocAso": 1,
+            "dFecEmiDI": "2024-05-06"
+        }
+    ]
+}

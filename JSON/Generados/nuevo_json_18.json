@@ -1,0 +1,65 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "013",
+    "dNumDoc": "18",
+    "dFeEmiDE": "2024-12-03 14:44:41",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "554169",
+        "dDVRec": 7,
+        "dNomRec": "CARLOS AVELINO AYALA GAVILAN",
+        "dDirRec": "Emigdia Reisofer 113",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "andresayala90@hotmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Matrícula, Período: 0 Año: 2024",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 800000.0,
+            "dTotBruOpeItem": 800000.0,
+            "dTotOpeItem": 800000.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 800000.0,
+        "dTotOpe": 800000.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 800000.0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 2,
+            "dNTimDI": "17012597",
+            "dEstDocAso": "001",
+            "dPExpDocAso": "008",
+            "dNumDocAso": "0063182",
+            "iTipoDocAso": 1,
+            "dFecEmiDI": "2024-08-13"
+        }
+    ]
+}

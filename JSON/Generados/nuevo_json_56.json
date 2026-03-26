@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "56",
+    "dFeEmiDE": "2024-10-25 15:17:21",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "5616014",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "OJEDA ALMADA JOSE JAVIER",
+        "dDirRec": "jose marti c sauce y boqueron 4barrio",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "Josejavierojedaalmada@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 2 Oper.:20247191722043",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 695100.0,
+            "dTotBruOpeItem": 695100.0,
+            "dTotOpeItem": 695100.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 695100.0,
+        "dTotOpe": 695100.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 695100.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000005622024091812871082966"
+        }
+    ]
+}

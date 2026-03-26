@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "22",
+    "dFeEmiDE": "2024-10-25 15:17:07",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "3488295",
+        "dDVRec": 2,
+        "dNomRec": "ARRUA LEGUIZAMON, ALDO ANTONIO",
+        "dDirRec": "SANTA ROSA 1297",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "aldo_arrua2@hotmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 2 Oper.:2024812022309",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 534000.0,
+            "dTotBruOpeItem": 534000.0,
+            "dTotOpeItem": 534000.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 534000.0,
+        "dTotOpe": 534000.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 534000.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000002122024091012552688450"
+        }
+    ]
+}

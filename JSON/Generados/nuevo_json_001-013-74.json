@@ -1,0 +1,76 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "013",
+    "dNumDoc": "74",
+    "dFeEmiDE": "2025-03-12 13:11:33",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "dCondTiCam": null,
+    "dTiCam": null,
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "1",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "5692701",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "LEGUIZA COVALAN LUCA MATHIAS",
+        "dDirRec": "",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "nutrimarthi00@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Cancela Cuotas:1",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 537900.0,
+            "dTotBruOpeItem": 537900.0,
+            "dTotOpeItem": 537900.0,
+            "iAfecIVA": 3,
+            "dPropIVA": 0,
+            "dTasaIVA": 0,
+            "dBasGravIVA": 0,
+            "dLiqIVAItem": 0,
+            "dBasExe": 0
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 537900.0,
+        "dSub5": 0,
+        "dSub10": 0,
+        "dTotOpe": 537900.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 537900.0,
+        "dIVA5": 0,
+        "dIVA10": 0,
+        "dLiqTotIVA5": null,
+        "dLiqTotIVA10": null,
+        "dIVAComi": null,
+        "dTotIVA": 0,
+        "dBaseGrav5": 0,
+        "dBaseGrav10": 0,
+        "dTBasGraIVA": 0,
+        "dTotalGs": "null"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001017007962422025030510988298644"
+        }
+    ]
+}

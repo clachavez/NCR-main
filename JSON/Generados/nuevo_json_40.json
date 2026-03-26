@@ -1,0 +1,60 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "40",
+    "dFeEmiDE": "2024-10-28 16:05:47",
+    "iTImp": 1,
+    "cMoneOpe": "USD",
+    "dCondTiCam": "1",
+    "dTiCam": "7656.0800",
+    "gDatRec": {
+        "iNatRec": 2,
+        "iTiOpe": 2,
+        "iTipIDRec": "4",
+        "cPaisRec": "PRY",
+        "iTiContRec": null,
+        "dNumIDRec": "1516649435",
+        "dRucRec": "null",
+        "dDVRec": null,
+        "dNomRec": "DE SOUSA  SCHNEIDER LEONARDO",
+        "dDirRec": "",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "ing.leoschneider@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 7 Oper.:20241291220492",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 727.0,
+            "dTotBruOpeItem": 727.0,
+            "dTotOpeItem": 727.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 727.0,
+        "dTotOpe": 727.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 727.0,
+        "dTotalGs": "5565970.1600"
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000003922024091314549166299"
+        }
+    ]
+}

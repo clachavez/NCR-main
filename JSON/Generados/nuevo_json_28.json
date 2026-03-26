@@ -1,0 +1,57 @@
+{
+    "iTiDE": 5,
+    "dEst": "001",
+    "dPunExp": "001",
+    "dNumDoc": "28",
+    "dFeEmiDE": "2024-10-25 15:17:09",
+    "iTImp": 1,
+    "cMoneOpe": "PYG",
+    "gDatRec": {
+        "iNatRec": 1,
+        "iTiOpe": 2,
+        "iTipIDRec": null,
+        "cPaisRec": "PRY",
+        "iTiContRec": "2",
+        "dNumIDRec": "null",
+        "dRucRec": "1194431",
+        "dDVRec": 5,
+        "dNomRec": "LARA  MENDIETA EGDAR ORLANDO",
+        "dDirRec": "GUILLERMO ARIAS 943 CDR PAIVA",
+        "dNumCasRec": 0,
+        "cCiuRec": 1,
+        "dEmailRec": "laramendieta@gmail.com"
+    },
+    "iMotEmi": 2,
+    "gCamItem": [
+        {
+            "dCodInt": "1",
+            "dDesProSer": "Pago Cuota 22 Oper.:202211111751550",
+            "cUniMed": 77,
+            "dDesUniMed": "UNI",
+            "dCantProSer": 1,
+            "dPUniProSer": 1099950.0,
+            "dTotBruOpeItem": 1099950.0,
+            "dTotOpeItem": 1099950.0,
+            "iAfecIVA": 3
+        }
+    ],
+    "gTotSub": {
+        "dSubExe": 1099950.0,
+        "dTotOpe": 1099950.0,
+        "dTotDesc": 0,
+        "dTotDescGlotem": 0,
+        "dTotAntItem": 0,
+        "dTotAnt": 0,
+        "dPorcDescTotal": 0,
+        "dDescTotal": 0,
+        "dAnticipo": 0,
+        "dRedon": 0,
+        "dTotGralOpe": 1099950.0
+    },
+    "gCamDEAsoc": [
+        {
+            "iTipDocAso": 1,
+            "dCdCDERef": "01800301820001011000002722024091112456343259"
+        }
+    ]
+}
